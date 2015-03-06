@@ -1,4 +1,4 @@
-# My menu
+# API
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
