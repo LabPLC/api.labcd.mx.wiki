@@ -11,7 +11,7 @@ Secretarías involucradas:
 Descripción: **Regresa información(ubicación del corralón y datos del arrastre) de un vehículo**
 
 
-URL: **api.labcd.mx/seguridad/corralones/111MMM**
+URL: **api.labcd.mx/v1/seguridad/corralones/111MMM**
 
 Método: **Get**
 
