@@ -6,7 +6,7 @@ Secretarías involucradas:
 
 * SSP
 
-No***
+***
 
 Descripción: **Regresa información(ubicación del corralón y datos del arrastre) de un vehículo**
 
