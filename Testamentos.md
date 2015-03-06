@@ -13,7 +13,7 @@ Descripción: **Regresa información de los testamentos con diferentes filtros(s
 
 URL: **
 **Actualización**
-    Cada que el vehículo es llevado a un corralón.
+    Cada que .
 
 **Restricciones:** 
     no
