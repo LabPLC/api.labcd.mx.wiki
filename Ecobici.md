@@ -11,9 +11,9 @@ Secretarías involucradas:
 Descripción: **Regresa información(nombre, dirección, estaciones proximas, localización y tipo de estación) de las estaciones de ecobici.**
 
 
-URL: **api.labcd.mx/bicycle_stations**
+URL: **api.labcd.mx/v1/movilidad/estaciones-ecobici**
 
-Método: **Get**
+Método: **GET**
 
 Parametros: **NO**
 
@@ -58,9 +58,9 @@ Cada que se cierre, cambie o cree una nueva estación de ecobici.
 Descripción: **Regresa información(número de candados disponibles y totales) de las estaciones de ecobici.**
 
 
-URL: **api.labcd.mx/bicycle_stations/3**
+URL: **api.labcd.mx/v1/movilidad/estaciones-ecobic/3**
 
-Método: **Get**
+Método: **GET**
 
 Parametros: **NO**
 
