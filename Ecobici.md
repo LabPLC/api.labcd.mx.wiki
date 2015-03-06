@@ -48,6 +48,8 @@ Ejemplo respuesta:
 	}...
 	]	
 
+**Paginado**
+URL *v1/movilidad/estaciones-ecobici?page=3
 **Actualización**
 Cada que se cierre, cambie o cree una nueva estación de ecobici.
 
