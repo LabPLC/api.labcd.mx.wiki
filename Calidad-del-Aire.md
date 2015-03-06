@@ -11,9 +11,9 @@ Secretarías involucradas:
 Descripción: **Regresa información(color y calificación) de la calidad del aire en 7 diferentes puntos, una recomendación y la temperatura en grados.**
 
 
-URL: **api.labcd.mx/air_quality**
+URL: **api.labcd.mx/v1/aire/calidad-actual**
 
-Método: **Get**
+Método: **GET**
 
 Parametros: **NO**
 
