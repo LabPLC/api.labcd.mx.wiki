@@ -49,7 +49,15 @@ Ejemplo respuesta:
 	]	
 
 **Paginado**
-URL *v1/movilidad/estaciones-ecobici?page=3
+Descripción: **Las estaciones se obtienen de 50 en 50**
+
+URL **api.labcd.mx/v1/movilidad/estaciones-ecobici?page=3**
+
+Parametros: 
+* **page**
+
+
+
 **Actualización**
 Cada que se cierre, cambie o cree una nueva estación de ecobici.
 
