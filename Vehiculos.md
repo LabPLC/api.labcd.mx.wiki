@@ -13,7 +13,7 @@ Secretarías involucradas:
 Descripción: **Regresa información(Datos del auto, infracciones, verificaciones y tenensias) de un vehículo**
 
 
-URL: **api.labcd.mx/movilidad/vehiculos/111MMM**
+URL: **api.labcd.mx/v1/movilidad/vehiculos/111MMM**
 
 Método: **Get**
 
