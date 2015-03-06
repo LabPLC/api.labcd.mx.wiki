@@ -7,6 +7,7 @@
 * [Taxis][taxis]
 * [Vehículos][vehiculos]
 * [Corralones][corralones]
+* [Testamentos][testamentos]
 
 [home]: https://github.com/LabPLC/api.labcd.mx/wiki
 [aire]: https://github.com/LabPLC/api.labcd.mx/wiki/Calidad-del-Aire
@@ -16,3 +17,4 @@
 [taxis]: https://github.com/LabPLC/api.labcd.mx/wiki/Taxis
 [vehiculos]: https://github.com/LabPLC/api.labcd.mx/wiki/Vehiculos
 [corralones]: https://github.com/LabPLC/api.labcd.mx/wiki/Corralones
+[testamentos]: https://github.com/LabPLC/api.labcd.mx/wiki/Testamentos
