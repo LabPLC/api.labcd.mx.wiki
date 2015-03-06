@@ -1,6 +1,6 @@
-# Bienvenido a api.labcd.mx wiki!
+### ¡Bienvenido a api.labcd.mx wiki!
 
-### Las APIs disponibles son:
+#### Las APIs disponibles son:
 * [Calidad del aire][aire]
 * [Ecobici][ecobici]
 * [Lineas de captura][lineas]
