@@ -11,7 +11,7 @@ Secretarías involucradas:
 Descripción: **Regresa true o false dependiendo si la linea de captura es válida**
 
 
-URL: **api.labcd.mx/finanzas/linea_captura/84107XXA05601N4JTM5C?importe=898&fecha=2015-03-31**
+URL: **api.labcd.mx/v1/finanzas/linea_captura/84107XXA05601N4JTM5C?importe=898&fecha=2015-03-31**
 
 Método: **Get**
 
