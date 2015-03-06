@@ -49,6 +49,7 @@ Ejemplo respuesta:
 	]	
 
 **Paginado**
+
 Descripción: **Las estaciones se obtienen de 50 en 50**
 
 URL **api.labcd.mx/v1/movilidad/estaciones-ecobici?page=3**
