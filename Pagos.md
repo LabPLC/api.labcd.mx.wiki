@@ -11,7 +11,7 @@ Secretarías involucradas:
 Descripción: **Regresa true o false dependiendo si el pago se ha realizado con exito, en caso de alguna falla muestra el mensaje**
 
 
-URL: **api.labcd.mx/finanzas/pagos/consulta?lineacaptura=84107XXA05601N4JTM5C&importe=898&fechapago=2015-03-31**
+URL: **api.labcd.mx/v1/finanzas/pagos/consulta?lineacaptura=84107XXA05601N4JTM5C&importe=898&fechapago=2015-03-31**
 
 Método: **Get**
 
