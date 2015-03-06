@@ -11,7 +11,7 @@ Secretarías involucradas:
 Descripción: **Regresa información testamentaría dependiendo de los parametros (fecha, semana, municipio, estado, etc).**
 
 ### Por Municipo: 
-URL: **http://api.labcd.mx/v1/servicios/testamentos?tipo=municipio&nombre_municipio=iztapalapa**
+URL: **api.labcd.mx/v1/servicios/testamentos?tipo=municipio&nombre_municipio=iztapalapa**
 
 Método: **Get**
 
@@ -24,7 +24,7 @@ Ejemplo respuesta:
 
     
 ### Por Estado Fecha de Captura:     
-URL: **http://api.labcd.mx/v1/servicios/testamentos?tipo=edo_fecha_captura&nombre_estado=Mexico&fecha_inicio=2015-01-01&fecha_fin=2015-02-01**
+URL: **api.labcd.mx/v1/servicios/testamentos?tipo=edo_fecha_captura&nombre_estado=Mexico&fecha_inicio=2015-01-01&fecha_fin=2015-02-01**
 
 Método: **Get**
 
@@ -39,7 +39,7 @@ Ejemplo respuesta:
 
     
 ### Por Estado:     
-URL: **http://api.labcd.mx/v1/servicios/testamentos?tipo=estado&nombre_estado=Mexico**
+URL: **api.labcd.mx/v1/servicios/testamentos?tipo=estado&nombre_estado=Mexico**
 
 Método: **Get**
 
@@ -52,7 +52,7 @@ Ejemplo respuesta:
 
     
 ### Por Fecha nacimiento:  
-URL: **http://api.labcd.mx/v1/servicios/testamentos?tipo=fecha_nacimiento_list&fecha_inicio=2015-01-01&fecha_fin=2015-02-01**
+URL: **api.labcd.mx/v1/servicios/testamentos?tipo=fecha_nacimiento_list&fecha_inicio=2015-01-01&fecha_fin=2015-02-01**
 Método: **Get**
 
 Parametros: 
@@ -65,7 +65,7 @@ Ejemplo respuesta:
 
     
 ### Por Lista:     
-URL: **http://api.labcd.mx/v1/servicios/testamentos?tipo=lista&fecha_inicio=2015-01-01&fecha_fin=2015-02-01**
+URL: **api.labcd.mx/v1/servicios/testamentos?tipo=lista&fecha_inicio=2015-01-01&fecha_fin=2015-02-01**
 
 Método: **Get**
 
@@ -79,7 +79,7 @@ Ejemplo respuesta:
 
     
 ### Por Fecha Conaptura Municipio:     
-URL: **http://api.labcd.mx/v1/servicios/testamentos?tipo=edo_fecha_captura&nombre_municipio=iztapalapa&fecha_inicio=2015-01-01&fecha_fin=2015-02-01**
+URL: **api.labcd.mx/v1/servicios/testamentos?tipo=edo_fecha_captura&nombre_municipio=iztapalapa&fecha_inicio=2015-01-01&fecha_fin=2015-02-01**
 
 Método: **Get**
 
@@ -94,7 +94,7 @@ Ejemplo respuesta:
 
     
 ### Por Lista Semanal:     
-URL: **http://api.labcd.mx/v1/servicios/testamentos?tipo=semanas_list&fecha_inicio=2015-01-01&fecha_fin=2015-02-01**
+URL: **api.labcd.mx/v1/servicios/testamentos?tipo=semanas_list&fecha_inicio=2015-01-01&fecha_fin=2015-02-01**
 
 Método: **Get**
 
