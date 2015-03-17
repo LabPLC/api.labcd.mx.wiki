@@ -11,7 +11,7 @@ Secretarías involucradas:
 Descripción: **Regresa información(placa, marca_modelo, status y fecha de fecha) de los taxis que realizarón la revista vehicular**
 
 
-URL: **api.labcd.mx/semovi_taxis/A05601**
+URL: **api.labcd.mx/v1/movilidad/taxis/A05601**
 
 Método: **Get**
 
