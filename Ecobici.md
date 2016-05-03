@@ -69,7 +69,7 @@ Cada que se cierre, cambie o cree una nueva estación de ecobici.
 Descripción: **Regresa información(número de candados disponibles y totales) de las estaciones de ecobici.**
 
 
-URL: **api.labcd.mx/v1/movilidad/estaciones-ecobic/3**
+URL: **api.labcd.mx/v1/movilidad/estaciones-ecobici/3**
 
 Método: **GET**
 
